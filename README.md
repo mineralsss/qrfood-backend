@@ -2,6 +2,8 @@
 
 A Flask backend API with MongoDB integration for managing users and posts.
 
+> 🚀 **Updated by Phat** - Enhanced documentation and features
+
 ## Features
 
 - RESTful API endpoints
@@ -42,7 +44,7 @@ A Flask backend API with MongoDB integration for managing users and posts.
 
 ## Installation
 
-1. Clone the repository and navigate to the project folder
+1. Clone the repository and navigate to the project folders
 2. Install dependencies:
    ```bash
    pip install -r requirements.txt
@@ -55,7 +57,7 @@ A Flask backend API with MongoDB integration for managing users and posts.
 
 ## Database Setup
 
-Seed the database with initial data:
+Seed the db with initial data:
 ```bash
 python seed_database.py
 ```
